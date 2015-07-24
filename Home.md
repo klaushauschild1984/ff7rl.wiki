@@ -2,3 +2,4 @@
 
 - [User Manual](User-Manual)
 - [Downloads](Downloads)
+- [Changelog](Changelog)
