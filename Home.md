@@ -1,1 +1,4 @@
-Welcome to the ff7rl wiki!
+# Final Fantasy 7 - roguelike
+
+- [User Manual](User-Manual)
+- [Downloads](Downloads)
