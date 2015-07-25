@@ -7,3 +7,4 @@
 - asset / resource management
 - simple sound system (.wav, .mp3)
 - configurable key bindings
+- debug console
