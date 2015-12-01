@@ -21,7 +21,7 @@ bindings. The default key bindings are:
 
 ## Debug Console
 
-The enable the debug console you have to start the game with command line argument "--debug". After launch hit the key bound to input
+To enable the debug console you have to start the game with command line argument "--debug". After launch hit the key bound to input
 `DEBUG_CONSOLE` to open it. The current game state will be bound to the variable `state`. In addition there are the following commands:
 
 - exit() - will exit the game
