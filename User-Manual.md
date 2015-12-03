@@ -3,7 +3,8 @@
 ## Command line options
 
 - "--mute" mutes the hole game
-- "--debug" activates logging and enables the debug console
+- "--debug" activates logging and enables the debug console and other debug features
+- "--initialState [STATE]" specifies the initial state of the game (only recognized with --debug)
 
 ## Input
 
