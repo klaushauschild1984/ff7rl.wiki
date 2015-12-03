@@ -7,7 +7,7 @@
 
 ## Input
 
-The key bindings are stored in a file named input.mapping aside the executable. If it is not present it will be created with the default key
+The key bindings are stored in a file named `input.mapping` aside the executable. If it is not present it will be created with the default key
 bindings. The default key bindings are:
 
 - ACCEPT=Enter
