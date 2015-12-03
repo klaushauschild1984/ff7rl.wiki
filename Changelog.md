@@ -7,5 +7,6 @@
 - asset / resource management
 - simple sound system (.wav, .mp3)
 - the sources contain the chiptune-converted soundtrack
+- build-in sound player for the sound track
 - configurable key bindings
 - debug console
