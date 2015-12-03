@@ -6,5 +6,6 @@
 - game state mechanism with state transition
 - asset / resource management
 - simple sound system (.wav, .mp3)
+- the sources contain the chiptune-converted soundtrack
 - configurable key bindings
 - debug console
