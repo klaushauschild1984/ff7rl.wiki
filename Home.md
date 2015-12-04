@@ -4,4 +4,4 @@
 - [Downloads](Downloads)
 - [Changelog](Changelog)
 
-![Intro](intro.png)
+![Intro](https://raw.githubusercontent.com/wiki/klaushauschild1984/ff7rl/intro.png)
