@@ -9,4 +9,4 @@
 - the sources contain the chiptune-converted soundtrack
 - build-in sound player for the sound track
 - configurable key bindings
-- debug console
+- debug console (with input suggestion by hitting TAB)
